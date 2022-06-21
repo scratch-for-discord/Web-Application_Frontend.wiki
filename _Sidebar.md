@@ -1,1 +1,3 @@
-- 
+- [Home](https://github.com/scratch-for-discord/Web-Application/wiki/home)
+- [Interface](https://github.com/scratch-for-discord/Web-Application/wiki/interface)
+  - [Interface Model](https://github.com/scratch-for-discord/Web-Application/wiki/interface)
