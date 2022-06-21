@@ -2,4 +2,4 @@
 - [Interface](https://github.com/scratch-for-discord/Web-Application/wiki/interface)
   - [Interface Model](https://github.com/scratch-for-discord/Web-Application/wiki/interface-model)
 - [Toolbox](https://github.com/scratch-for-discord/Web-Application/wiki/toolbox)
-  - [Interface Model](https://github.com/scratch-for-discord/Web-Application/wiki/toolbox-model)
+  - [Toolbox Model](https://github.com/scratch-for-discord/Web-Application/wiki/toolbox-model)
