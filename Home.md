@@ -14,4 +14,4 @@ This wiki is about _every_ source-coding documentation about the Web Application
 
   - ### Model
 
-  - ### [To-Do List]((https://github.com/orgs/scratch-for-discord/projects/1))
+  - ### [To-Do List](https://github.com/orgs/scratch-for-discord/projects/1)
