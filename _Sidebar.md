@@ -1,11 +1,11 @@
-- ## [Home](https://github.com/scratch-for-discord/Web-Application/wiki/home)
+- ## [Home](https://github.com/scratch-for-discord/Web-Application/wiki/Home)
 
 ***
 
-- ## [Interface](https://github.com/scratch-for-discord/Web-Application/wiki/interface)
+- ## [Interface](https://github.com/scratch-for-discord/Web-Application/wiki/Interface)
 
-  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/interface-model)
+  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Interface-model)
 
-- ## [Toolbox](https://github.com/scratch-for-discord/Web-Application/wiki/toolbox)
+- ## [Toolbox](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox)
 
-  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/toolbox-model)
+  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox-model)
