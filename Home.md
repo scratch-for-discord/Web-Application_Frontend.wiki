@@ -6,12 +6,12 @@ This wiki is about _every_ source-coding documentation about the Web Application
 
 - ## Interface
 
-  - ### Model
+  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Interface-Model)
 
   - ### [To-Do List](https://github.com/orgs/scratch-for-discord/projects/4)
 
 - ## Toolbox
 
-  - ### Model
+  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox-Model)
 
   - ### [To-Do List](https://github.com/orgs/scratch-for-discord/projects/1)
