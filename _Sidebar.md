@@ -1,3 +1,5 @@
+<!-- # S4D︱Web Application︱Wiki - Sidebar -->
+
 - ## [Home](https://github.com/scratch-for-discord/Web-Application/wiki/Home)
 
 ***
