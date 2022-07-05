@@ -1,4 +1,4 @@
-<!-- # S4D︱Web Application︱Wiki -->
+<!-- # S4D︱Web Application︱Wiki - Home -->
 
 Welcome to the S4D Web Application Wiki!
 
