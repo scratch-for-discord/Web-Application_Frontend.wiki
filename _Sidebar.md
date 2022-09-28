@@ -1,4 +1,4 @@
-<!-- # S4D︱Web Application︱Wiki - Sidebar -->
+<!-- # S4D︱Wiki︱Web-Application︱Sidebar -->
 
 - ## [Home](https://github.com/scratch-for-discord/Web-Application/wiki/Home)
 
@@ -6,8 +6,13 @@
 
 - ## [Interface](https://github.com/scratch-for-discord/Web-Application/wiki/Interface)
 
-  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Interface-model)
+  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Interface-Model)
 
 - ## [Toolbox](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox)
 
-  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox-model)
+  - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox-Model)
+
+  - ### [Blocks](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Toolbox-Blocks)
+
+    - #### [Guidelines](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Toolbox-Blocks-Guidelines)
+
