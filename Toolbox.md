@@ -8,6 +8,6 @@ This wiki is about every source-coding documentation about the Web Application T
 
 - ## [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox-Model)
 
-- ## [Blocks](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Blocks)
+- ## [Blocks](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Toolbox-Blocks)
 
   - ### [Guidelines](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Toolbox-Blocks-Guidelines)
