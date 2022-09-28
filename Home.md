@@ -2,7 +2,7 @@
 
 Welcome to the S4D Web Application Wiki!
 
-This wiki is about _every_ source-coding documentation about the Web Application _(different from user documentation)_
+This wiki is about every source-coding documentation about the Web Application _(different from user documentation)_
 
 ***
 
@@ -10,10 +10,6 @@ This wiki is about _every_ source-coding documentation about the Web Application
 
   - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Interface-Model)
 
-  - ### [To-Do List](https://github.com/orgs/scratch-for-discord/projects/4)
-
 - ## [Toolbox](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox)
 
   - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Toolbox-Model)
-
-  - ### [To-Do List](https://github.com/orgs/scratch-for-discord/projects/1)
