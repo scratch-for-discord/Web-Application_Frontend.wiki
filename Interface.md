@@ -1,4 +1,4 @@
-<!-- # S4D︱Wiki︱Web Application﹣Interface -->
+<!-- # S4D︱Wiki︱Web-Application﹣Interface -->
 
 Welcome to the S4D Web Application Interface Wiki!
 
