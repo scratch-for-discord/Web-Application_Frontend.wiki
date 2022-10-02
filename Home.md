@@ -18,3 +18,5 @@ This wiki is about every source-coding documentation about the Web Application _
 
     - #### [Guidelines](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Toolbox-Blocks-Guidelines)
 
+    - #### [Discord](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki/Toolbox-Blocks-Discord)
+
