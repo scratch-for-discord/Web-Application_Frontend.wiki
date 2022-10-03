@@ -1,6 +1,6 @@
 <!-- # S4D︱Wiki︱Web-Application﹣Interface -->
 
-Welcome to the S4D Web-Application Wiki!
+Welcome to the S4D Web-Application Wiki!  
 It is about every source-coding documentation about the Web-Application Interface
 
 ***
