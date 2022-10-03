@@ -1,3 +1,10 @@
+<!-- # S4D︱Wiki︱Web-Application﹣Toolbox﹣Blocks︱Discord -->
+
+Welcome to the S4D Web-Application Toolbox Blocks Discord Wiki!  
+It is about every source-coding documentation about the Web-Application Toolbox Blocks Discord
+
+***
+
 ## [Discord Events](https://discord.js.org/#/docs/discord.js/stable/class/Client)
 
 ### Concepts
