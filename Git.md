@@ -7,8 +7,8 @@ It is about every source-coding documentation about the Web-Application Git
 
 ## [Branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches)
 
-- **[`master`](https://github.com/scratch-for-discord/Web-Application_Frontend)** : 
-- **[`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop)** : 
+- **[`master`](https://github.com/scratch-for-discord/Web-Application_Frontend) _(protected﹣undeletable, requires PR)_** : 
+- **[`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop) _(protected﹣undeletable)_** : 
 - **[`feature/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=feature%2F)** : 
 - **[`update/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=update%2F)** : 
 - **[`fix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=fix%2F)** : 
@@ -17,7 +17,9 @@ It is about every source-coding documentation about the Web-Application Git
 
 ## [Pull Requests](https://github.com/scratch-for-discord/Web-Application_Frontend/pulls)
 
-
+1. - [x] First step
+2. - [x] Second step
+3. - [x] Third step
 
 ## [Bugs](https://github.com/scratch-for-discord/Web-Application_Frontend/labels/Bug)
 
