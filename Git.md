@@ -17,12 +17,14 @@ It is about every source-coding documentation about the Web-Application Git
 
 ## [Pull Requests](https://github.com/scratch-for-discord/Web-Application_Frontend/pulls)
 
-1. - [x] First step
-2. - [x] Second step
-3. - [x] Third step
+
 
 ## [Bugs](https://github.com/scratch-for-discord/Web-Application_Frontend/labels/Bug)
 
-Happening in the [`master`](https://github.com/scratch-for-discord/Web-Application_Frontend) branch :
+**Is in the [`master`](https://github.com/scratch-for-discord/Web-Application_Frontend) branch**:
+
+1. - [x] First step
+2. - [x] Second step
+3. - [x] Third step
 
 ## [Developer's Documentation](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki)
