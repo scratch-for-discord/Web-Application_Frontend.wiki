@@ -1,8 +1,7 @@
 <!-- # S4D︱Wiki︱Web-Application﹣Toolbox -->
 
-Welcome to the S4D Web Application Interface Wiki!
-
-This wiki is about every source-coding documentation about the Web Application Toolbox _(different from user documentation)_
+Welcome to the S4D Web-Application Toolbox Wiki!  
+It is about every source-coding documentation about the Web-Application Toolbox
 
 ***
 
