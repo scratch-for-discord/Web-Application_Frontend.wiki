@@ -4,6 +4,8 @@
 
 ***
 
+- ## [Git](https://github.com/scratch-for-discord/Web-Application/wiki/Git)
+
 - ## [Interface](https://github.com/scratch-for-discord/Web-Application/wiki/Interface)
 
   - ### [Model](https://github.com/scratch-for-discord/Web-Application/wiki/Interface-Model)
