@@ -7,13 +7,13 @@ It is about every source-coding documentation about the Web-Application Git
 
 ## [Branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches)
 
-- **[`master`](https://github.com/scratch-for-discord/Web-Application_Frontend) _(protected﹣undeletable, requires PR)_** : 
-- **[`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop) _(protected﹣undeletable)_** : 
-- **[`feature/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=feature%2F)** : 
-- **[`update/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=update%2F)** : 
-- **[`fix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=fix%2F)** : 
-- **[`hotfix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=hotfix%2F)** : 
-- **[`release/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=release%2F)** : branches for future releases, using the same branching system than current release branches
+- **[`master`](https://github.com/scratch-for-discord/Web-Application_Frontend) _(protected﹣undeletable, requires PR)_** : production-ready and deployed code
+- **[`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop) _(protected﹣undeletable)_** : general development
+- **[`feature/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=feature%2F) _(temporary)_** : per-feature development
+- **[`update/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=update%2F) _(temporary)_** : per-update development
+- **[`fix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=fix%2F) _(temporary)_** : per-fix development from [`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop)
+- **[`hotfix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=hotfix%2F) _(temporary)_** : per-hotfix development from [`master`](https://github.com/scratch-for-discord/Web-Application_Frontend)
+- **[`release/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=release%2F)* _(temporary)_* : branches for future releases, using the same branching system than current release branches
 
 ## [Pull Requests](https://github.com/scratch-for-discord/Web-Application_Frontend/pulls)
 
