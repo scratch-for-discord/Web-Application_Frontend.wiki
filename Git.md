@@ -5,3 +5,22 @@ It is about every source-coding documentation about the Web-Application Git
 
 ***
 
+## [Branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches)
+
+- **[`master`](https://github.com/scratch-for-discord/Web-Application_Frontend)** : 
+- **[`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop)** : 
+- **[`feature/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=feature%2F)** : 
+- **[`update/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=update%2F)** : 
+- **[`fix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=fix%2F)** : 
+- **[`hotfix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=hotfix%2F)** : 
+- **[`release/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=release%2F)** : branches for future releases, using the same branching system than current release branches
+
+## [Pull Requests](https://github.com/scratch-for-discord/Web-Application_Frontend/pulls)
+
+
+
+## [Bugs](https://github.com/scratch-for-discord/Web-Application_Frontend/labels/Bug)
+
+Happening in the [`master`](https://github.com/scratch-for-discord/Web-Application_Frontend) branch :
+
+## [Developer's Documentation](https://github.com/scratch-for-discord/Web-Application_Frontend/wiki)
