@@ -2,7 +2,7 @@
 
 ### Concepts
 
-Every Discord Events would need to be concatenated in blocks while keeping their respective concept logic
+Every [Discord Events](https://discord.js.org/#/docs/discord.js/stable/class/Client) would need to be concatenated in blocks while keeping their respective concept logic
 
 ### Block
 
