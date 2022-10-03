@@ -13,7 +13,7 @@ It is about every source-coding documentation about the Web-Application Git
 - **[`update/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=update%2F) _(temporary)_** : per-update development
 - **[`fix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=fix%2F) _(temporary)_** : per-fix development from [`develop`](https://github.com/scratch-for-discord/Web-Application_Frontend/tree/develop)
 - **[`hotfix/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=hotfix%2F) _(temporary)_** : per-hotfix development from [`master`](https://github.com/scratch-for-discord/Web-Application_Frontend)
-- **[`release/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=release%2F)* _(temporary)_** : branches for future releases, using the same branching system than current release branches
+- **[`release/` branches](https://github.com/scratch-for-discord/Web-Application_Frontend/branches/all?query=release%2F) _(temporary)_** : branches for future releases, using the same branching system than current release branches
 
 ## [Pull Requests](https://github.com/scratch-for-discord/Web-Application_Frontend/pulls)
 
