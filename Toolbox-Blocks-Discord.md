@@ -1,10 +1,10 @@
-# [Discord Events](https://discord.js.org/#/docs/discord.js/stable/class/Client)
+## [Discord Events](https://discord.js.org/#/docs/discord.js/stable/class/Client)
 
-## Concepts
+### Concepts
 
 Every Discord Events would need to be concatenated in blocks while keeping their respective concept logic
 
-## Interface
+### Block
 
 When
 - - [ ] Guild
@@ -94,7 +94,7 @@ When
    - - [ ] Reconnecting _([shardReconnecting](https://discord.js.org/#/docs/main/stable/class/Client?scrollTo=e-shardReconnecting))_
    - - [ ] Error _([shardError](https://discord.js.org/#/docs/main/stable/class/Client?scrollTo=e-shardError))_
 
-## Documentation
+### Documentation
 
 - [Discord.js Events Documentation](https://discord.js.org/#/docs/discord.js/stable/class/Client)
 - [Discord.js Documentation](https://discord.js.org/#/docs)
