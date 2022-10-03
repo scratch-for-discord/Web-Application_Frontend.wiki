@@ -1,6 +1,7 @@
 <!-- # S4D︱Wiki︱Web-Application﹣Toolbox﹣Blocks︱Guidelines -->
 
-<!-- to fill -->
+Welcome to the S4D Web-Application Toolbox Blocks Guidelines Wiki!  
+It is about every source-coding documentation about the Web-Application Toolbox Blocks Guidelines
 
 ***
 
